@@ -1,0 +1,50 @@
+        .name {
+            text-align: center;
+            font-weight: bold;
+            font-size: 30px;
+            margin-bottom: 2px;
+        }
+        .tag {
+            text-align: center;
+            font-size: 15px;
+            color: rgb(76, 76, 76);
+            margin-bottom: 18px;
+        }
+        .about-head {
+            font-size: 25px;
+            font-weight: bold;
+            margin-top: 18px;
+            margin-bottom: 6px;
+            text-decoration: underline;
+        }
+        .about-content {
+            font-size: 14px;
+            color: rgb(76, 76, 76);
+            width: 890px;
+            margin-bottom: 18px;
+        }
+        .skills-head {
+            font-size: 25px;
+            font-weight: bold;
+            margin-top: 18px;
+            margin-bottom: 6px;
+            text-decoration: underline;
+        }
+        .skills-content {
+             font-size: 14px;
+            width: 890px;
+            margin-bottom: 18px;
+           color: rgb(76, 76, 76);
+        }
+        .contact-head {
+            font-size: 25px;
+            font-weight: bold;
+            margin-top: 18px;
+            margin-bottom: 6px;
+            text-decoration: underline;
+        }
+        .contact-content {
+            font-size: 14px;
+            width: 890px;
+            color: rgb(94, 93, 93);
+        }
